@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join as Milkman - MilkMithas</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo.png" alt="MilkMithas">
+                    <span>MilkMithas</span>
+                </div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                    <a href="index.html#categories" class="nav-link"><i class="fas fa-list"></i> Categories</a>
+                    <a href="index.html#offers" class="nav-link"><i class="fas fa-tag"></i> Offers</a>
+                    <a href="cart.html" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="nav-link"><i class="fas fa-user"></i> Login</a>
+                </nav>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Milkman Form Section -->
+    <section class="milkman-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h1>Join Our Milkman Network</h1>
+                    <p>Partner with MilkMithas and grow your business</p>
+                </div>
+                
+                <form id="milkmanForm" class="milkman-form">
+                    <div class="form-section">
+                        <h3>Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="age">Age</label>
+                                <input type="number" id="age" name="age" min="18" max="65">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address">Full Address *</label>
+                            <textarea id="address" name="address" rows="3" required></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Business Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="experience">Years of Experience *</label>
+                                <select id="experience" name="experience" required>
+                                    <option value="">Select Experience</option>
+                                    <option value="0-1">0-1 years</option>
+                                    <option value="1-3">1-3 years</option>
+                                    <option value="3-5">3-5 years</option>
+                                    <option value="5+">5+ years</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="milkSource">Milk Source *</label>
+                                <select id="milkSource" name="milkSource" required>
+                                    <option value="">Select Source</option>
+                                    <option value="own-farm">Own Farm</option>
+                                    <option value="local-suppliers">Local Suppliers</option>
+                                    <option value="dairy-cooperative">Dairy Cooperative</option>
+                                    <option value="multiple-sources">Multiple Sources</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dailyCapacity">Daily Milk Capacity (Liters) *</label>
+                                <input type="number" id="dailyCapacity" name="dailyCapacity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="deliveryArea">Delivery Area/Locality *</label>
+                                <input type="text" id="deliveryArea" name="deliveryArea" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="products">Products You Can Supply *</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox">
+                                    <input type="checkbox" name="products" value="milk">
+                                    <span class="checkmark"></span>
+                                    Milk
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="products" value="curd">
+                                    <span class="checkmark"></span>
+                                    Curd/Yogurt
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="products" value="paneer">
+                                    <span class="checkmark"></span>
+                                    Paneer
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="products" value="butter">
+                                    <span class="checkmark"></span>
+                                    Butter
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="products" value="ghee">
+                                    <span class="checkmark"></span>
+                                    Ghee
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="products" value="buttermilk">
+                                    <span class="checkmark"></span>
+                                    Buttermilk
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Vehicle & Equipment</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="vehicleType">Delivery Vehicle Type *</label>
+                                <select id="vehicleType" name="vehicleType" required>
+                                    <option value="">Select Vehicle</option>
+                                    <option value="bicycle">Bicycle</option>
+                                    <option value="bike">Motorcycle</option>
+                                    <option value="scooter">Scooter</option>
+                                    <option value="e-vehicle">E-Vehicle</option>
+                                    <option value="auto">Auto Rickshaw</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="storage">Storage Facility *</label>
+                                <select id="storage" name="storage" required>
+                                    <option value="">Select Storage</option>
+                                    <option value="refrigerator">Refrigerator</option>
+                                    <option value="deep-freezer">Deep Freezer</option>
+                                    <option value="cooler">Cooler</option>
+                                    <option value="basic">Basic Storage</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Additional Information</h3>
+                        <div class="form-group">
+                            <label for="whyJoin">Why do you want to join MilkMithas? *</label>
+                            <textarea id="whyJoin" name="whyJoin" rows="3" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="references">References (if any)</label>
+                            <textarea id="references" name="references" rows="2" placeholder="Previous work experience or references"></textarea>
+                        </div>
+                        
+                        <div class="form-options">
+                            <label class="checkbox">
+                                <input type="checkbox" name="terms" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="#" class="privacy-link">Terms & Conditions</a> and <a href="#" class="privacy-link">Privacy Policy</a>
+                            </label>
+                            <label class="checkbox">
+                                <input type="checkbox" name="availability" required>
+                                <span class="checkmark"></span>
+                                I can commit to early morning deliveries (5 AM - 9 AM)
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="MilkMithas">
+                        <span>MilkMithas</span>
+                    </div>
+                    <p>Fresh dairy delivered to your doorstep in just 10 minutes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#categories">Categories</a></li>
+                        <li><a href="index.html#offers">Offers</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#" class="about-link">About Us</a></li>
+                        <li><a href="#" class="contact-link">Contact Us</a></li>
+                        <li><a href="#" class="faq-link">FAQs</a></li>
+                        <li><a href="#" class="privacy-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> hello@milkMithas.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MilkMithas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

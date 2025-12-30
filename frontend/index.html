@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MilkMithas - Fresh Dairy Delivered in 10 Mins</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo.png" alt="MilkMithas">
+                    <span>MilkMithas</span>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for milk, curd, paneer...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <nav class="nav-links">
+                    <a href="#" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                    <a href="#categories" class="nav-link"><i class="fas fa-list"></i> Categories</a>
+                    <a href="#offers" class="nav-link"><i class="fas fa-tag"></i> Offers</a>
+                    <a href="cart.html" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="nav-link"><i class="fas fa-user"></i> Login</a>
+                </nav>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <img src="images/logo.png" alt="MilkMithas">
+                <span>MilkMithas</span>
+            </div>
+            <button class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#" class="mobile-nav-link"><i class="fas fa-home"></i> Home</a>
+            <a href="#categories" class="mobile-nav-link"><i class="fas fa-list"></i> Categories</a>
+            <a href="#offers" class="mobile-nav-link"><i class="fas fa-tag"></i> Offers</a>
+            <a href="cart.html" class="mobile-nav-link"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-count">0</span></a>
+            <a href="login.html" class="mobile-nav-link"><i class="fas fa-user"></i> Login</a>
+        </nav>
+    </div>
+
+    <!-- Location Check Modal -->
+    <div class="modal" id="locationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Check Service Availability</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Enter your pincode to check if we deliver in your area</p>
+                <div class="pincode-check">
+                    <input type="text" id="homePincode" placeholder="Enter 6-digit pincode" maxlength="6">
+                    <button class="btn btn-primary" id="checkPincodeBtn">Check Availability</button>
+                </div>
+                <div class="location-result" id="locationResult"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Fresh Dairy Delivered in <span class="highlight">10 Minutes</span></h1>
+                <p class="hero-subtitle">Pure, farm-fresh dairy products straight to your doorstep</p>
+                <div class="hero-btns">
+                    <button class="btn btn-primary" id="orderNowBtn">Order Now</button>
+                    <button class="btn btn-secondary">Download App</button>
+                </div>
+                <div class="location-access">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="checkLocationBtn" style="cursor: pointer;">Check service availability in your area</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-bg.jpg" alt="Fresh Dairy Products">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        
+        <div class="container">
+            <h2 class="section-title">Our Dairy Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="milk">
+                    <div class="category-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <h3>Milk</h3>
+                </div>
+                <div class="category-card" data-category="curd">
+                    <div class="category-icon">
+                        <i class="fas fa-blender"></i>
+                    </div>
+                    <h3>Curd & Yogurt</h3>
+                </div>
+                <div class="category-card" data-category="paneer">
+                    <div class="category-icon">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <h3>Cheese & Paneer</h3>
+                </div>
+                <div class="category-card" data-category="ice-cream">
+                    <div class="category-icon">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <h3>Ice Cream</h3>
+                </div>
+                <div class="category-card" data-category="butter">
+                    <div class="category-icon">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <h3>Butter & Ghee</h3>
+                </div>
+                <div class="category-card" data-category="sweets">
+                    <div class="category-icon">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <h3>Sweets</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="chef-pick">Chef's Pick</button>
+                <button class="filter-btn" data-filter="farm-special">Farm Special</button>
+                <button class="filter-btn" data-filter="new-arrival">New Arrivals</button>
+            </div>
+            <div class="products-grid" id="products-container">
+                <!-- Products will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Frequently Bought Together -->
+    <section class="frequently-bought">
+        <div class="container">
+            <h2 class="section-title">Frequently Bought Together</h2>
+            <div class="frequently-bought-grid" id="frequentlyBought">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How MilkMithas Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Select Location</h3>
+                    <p>Allow location access or enter your pincode</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Add Products</h3>
+                    <p>Browse categories and add items to cart</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Quick Delivery</h3>
+                    <p>Get fresh dairy delivered in just 10 minutes</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Enjoy & Earn</h3>
+                    <p>Enjoy fresh products and earn reward coins</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="offers">
+        <div class="container">
+            <h2 class="section-title">Exciting Offers</h2>
+            <div class="offers-slider">
+                <div class="offer-card">
+                    <div class="offer-badge">50% OFF</div>
+                    <div class="offer-content">
+                        <h3>First Order</h3>
+                        <p>Get 50% off on your first dairy order</p>
+                        <button class="btn btn-outline">Grab Now</button>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">COMBO</div>
+                    <div class="offer-content">
+                        <h3>Milk & Curd Combo</h3>
+                        <p>Buy 1L milk & 500g curd at special price</p>
+                        <button class="btn btn-outline">Grab Now</button>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">FREE</div>
+                    <div class="offer-content">
+                        <h3>Free Butter</h3>
+                        <p>Get 100g butter free on orders above ₹200</p>
+                        <button class="btn btn-outline">Grab Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Section -->
+    <section class="subscription">
+        <div class="container">
+            <div class="subscription-content">
+                <h2>Never Run Out of Dairy</h2>
+                <p>Subscribe to your favorite products and get automatic deliveries</p>
+                <div class="subscription-options">
+                    <div class="subscription-option">
+                        <h3>Daily</h3>
+                        <p>Perfect for milk & daily essentials</p>
+                        <button class="btn btn-primary subscribe-btn" data-plan="daily">Subscribe</button>
+                    </div>
+                    <div class="subscription-option">
+                        <h3>Weekly</h3>
+                        <p>Ideal for cheese, butter & yogurt</p>
+                        <button class="btn btn-primary subscribe-btn" data-plan="weekly">Subscribe</button>
+                    </div>
+                    <div class="subscription-option">
+                        <h3>Monthly</h3>
+                        <p>Great for ghee & specialty items</p>
+                        <button class="btn btn-primary subscribe-btn" data-plan="monthly">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2 class="section-title">Why Choose MilkMithas?</h2>
+            <div class="blog-posts">
+                <div class="blog-post">
+                    <div class="blog-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Quality Assurance</h3>
+                    <p>All our products go through rigorous quality checks to ensure you get the freshest dairy.</p>
+                </div>
+                <div class="blog-post">
+                    <div class="blog-image">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Ultra-Fast Delivery</h3>
+                    <p>We deliver in just 10 minutes with our optimized delivery network.</p>
+                </div>
+                <div class="blog-post">
+                    <div class="blog-image">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <h3>Best Prices</h3>
+                    <p>Get farm-fresh products at wholesale prices with no middlemen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Us Section -->
+    <section class="join-us">
+        <div class="container">
+            <div class="join-content">
+                <h2>Are You a Milkman?</h2>
+                <p>Join our network and earn more with MilkMithas</p>
+                <button class="btn btn-primary" id="joinMilkmanBtn">Join With Us</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="MilkMithas">
+                        <span>MilkMithas</span>
+                    </div>
+                    <p>Fresh dairy delivered to your doorstep in just 10 minutes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#offers">Offers</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#" class="about-link">About Us</a></li>
+                        <li><a href="#" class="contact-link">Contact Us</a></li>
+                        <li><a href="#" class="faq-link">FAQs</a></li>
+                        <li><a href="#" class="privacy-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> hello@milkMithas.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MilkMithas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot">
+        <div class="chatbot-icon">
+            <i class="fas fa-comments"></i>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

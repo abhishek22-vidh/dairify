@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - MilkMithas</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo.png" alt="MilkMithas">
+                    <span>MilkMithas</span>
+                </div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                    <a href="index.html#categories" class="nav-link"><i class="fas fa-list"></i> Categories</a>
+                    <a href="index.html#offers" class="nav-link"><i class="fas fa-tag"></i> Offers</a>
+                    <a href="cart.html" class="nav-link cart-icon active">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="nav-link"><i class="fas fa-user"></i> Login</a>
+                </nav>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <h1 class="page-title">Your Cart</h1>
+            
+            <div class="cart-content">
+                <div class="cart-items" id="cartItemsContainer">
+                    <!-- Cart items will be loaded dynamically -->
+                </div>
+                
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery</span>
+                        <span>FREE</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span id="tax">₹0</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="total">₹0</span>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="proceedToCheckout">Proceed to Checkout</button>
+                    
+                    <div class="suggestions">
+                        <h4>Frequently Bought Together</h4>
+                        <div class="suggestion-item">
+                            <img src="images/product-placeholder.jpg" alt="Butter">
+                            <div class="suggestion-details">
+                                <h5>Amul Butter</h5>
+                                <p>₹50</p>
+                                <button class="btn btn-outline btn-sm add-to-cart" data-id="4">Add</button>
+                            </div>
+                        </div>
+                        <div class="suggestion-item">
+                            <img src="images/product-placeholder.jpg" alt="Bread">
+                            <div class="suggestion-details">
+                                <h5>Whole Wheat Bread</h5>
+                                <p>₹35</p>
+                                <button class="btn btn-outline btn-sm add-to-cart" data-id="7">Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reorder-section">
+                <h3>Reorder Previous Orders</h3>
+                <div class="reorder-options" id="reorderContainer">
+                    <!-- Previous orders will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="MilkMithas">
+                        <span>MilkMithas</span>
+                    </div>
+                    <p>Fresh dairy delivered to your doorstep in just 10 minutes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#categories">Categories</a></li>
+                        <li><a href="index.html#offers">Offers</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#" class="about-link">About Us</a></li>
+                        <li><a href="#" class="contact-link">Contact Us</a></li>
+                        <li><a href="#" class="faq-link">FAQs</a></li>
+                        <li><a href="#" class="privacy-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> hello@milkMithas.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MilkMithas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

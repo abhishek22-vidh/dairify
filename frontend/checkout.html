@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - MilkMithas</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/logo.png" alt="MilkMithas">
+                    <span>MilkMithas</span>
+                </div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                    <a href="index.html#categories" class="nav-link"><i class="fas fa-list"></i> Categories</a>
+                    <a href="index.html#offers" class="nav-link"><i class="fas fa-tag"></i> Offers</a>
+                    <a href="cart.html" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="nav-link"><i class="fas fa-user"></i> Login</a>
+                </nav>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <h1 class="page-title">Checkout</h1>
+            
+            <div class="checkout-content">
+                <div class="checkout-form">
+                    <div class="form-section">
+                        <h3>Delivery Address</h3>
+                        <div class="address-options">
+                            <div class="address-option selected">
+                                <h4>Home</h4>
+                                <p>123, Main Street, Andheri West, Mumbai - 400053</p>
+                                <button class="btn-edit">Edit</button>
+                            </div>
+                            <div class="address-option">
+                                <h4>Work</h4>
+                                <p>456, Business Park, Bandra East, Mumbai - 400051</p>
+                                <button class="btn-edit">Edit</button>
+                            </div>
+                            <button class="btn-add-address">
+                                <i class="fas fa-plus"></i> Add New Address
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Delivery Time</h3>
+                        <div class="delivery-options">
+                            <div class="delivery-option selected">
+                                <i class="fas fa-bolt"></i>
+                                <span>Express Delivery (10 mins)</span>
+                            </div>
+                            <div class="delivery-option">
+                                <i class="fas fa-clock"></i>
+                                <span>Schedule Later</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Payment Method</h3>
+                        <div class="payment-options">
+                            <div class="payment-option">
+                                <input type="radio" id="razorpay" name="payment" checked>
+                                <label for="razorpay">
+                                    <i class="fas fa-credit-card"></i>
+                                    <span>Razorpay</span>
+                                </label>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" id="cod" name="payment">
+                                <label for="cod">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>Cash on Delivery</span>
+                                </label>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" id="wallet" name="payment">
+                                <label for="wallet">
+                                    <i class="fas fa-wallet"></i>
+                                    <span>MilkMithas Wallet</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Apply Rewards</h3>
+                        <div class="rewards-section">
+                            <div class="reward-balance">
+                                <i class="fas fa-coins"></i>
+                                <span>You have 150 coins</span>
+                            </div>
+                            <div class="reward-options">
+                                <div class="reward-option">
+                                    <input type="radio" id="reward50" name="reward">
+                                    <label for="reward50">Use 50 coins (₹5 off)</label>
+                                </div>
+                                <div class="reward-option">
+                                    <input type="radio" id="reward100" name="reward">
+                                    <label for="reward100">Use 100 coins (₹10 off)</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="order-items" id="checkoutItems">
+                        <!-- Order items will be loaded dynamically -->
+                    </div>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="checkoutSubtotal">₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery</span>
+                            <span>FREE</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax</span>
+                            <span id="checkoutTax">₹0</span>
+                        </div>
+                        <div class="summary-row discount">
+                            <span>Discount</span>
+                            <span>-₹0</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="checkoutTotal">₹0</span>
+                        </div>
+                    </div>
+                    <div class="cancellation-note">
+                        <i class="fas fa-info-circle"></i>
+                        <span>You can cancel this order within 5 minutes of placing</span>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="place-order">Place Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="MilkMithas">
+                        <span>MilkMithas</span>
+                    </div>
+                    <p>Fresh dairy delivered to your doorstep in just 10 minutes.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#categories">Categories</a></li>
+                        <li><a href="index.html#offers">Offers</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#" class="about-link">About Us</a></li>
+                        <li><a href="#" class="contact-link">Contact Us</a></li>
+                        <li><a href="#" class="faq-link">FAQs</a></li>
+                        <li><a href="#" class="privacy-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> hello@milkMithas.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MilkMithas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
